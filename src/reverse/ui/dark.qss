@@ -1,0 +1,62 @@
+QWidget {background:@BG;color:@WHITE;font:14px "@FONT";}
+QLabel, QCheckBox, QScrollArea, QScrollArea>QWidget>QWidget {background:transparent;}
+QWidget#rail, QWidget#rail QWidget {background:@NAV;}
+QWidget#inspect {background:#0e1726;}
+QWidget#inspect QWidget {background:transparent;}
+QSplitter::handle {background:@LINE;}
+QSplitter::handle:hover {background:@CYAN;}
+QLabel#heading {font-size:25px;font-weight:600;}
+QLabel#title {font-size:21px;font-weight:600;}
+QLabel#brand {letter-spacing:2px;font-size:19px;font-weight:700;}
+QLabel#caption {color:@MUTED;font-size:11px;letter-spacing:1.5px;font-weight:600;}
+QLabel#muted {color:@MUTED;font-size:13px;}
+QLabel#code {color:@CYAN;font:600 14px "Consolas";}
+QLabel#demo, QWidget#rail QLabel#demo {background:#302611;color:#ffc467;border:1px solid #735323;border-radius:4px;font-size:11px;font-weight:700;letter-spacing:1px;padding:5px;}
+QLabel#good {color:@GREEN;font-weight:600;}
+QLabel#error {color:#ff8383;}
+QLabel#divider, QWidget#rail QLabel#divider, QWidget#inspect QLabel#divider {background:@LINE;}
+QPushButton,QComboBox,QLineEdit,QTextEdit,QDateTimeEdit,QPlainTextEdit,QSpinBox {background:@PANEL;border:1px solid @LINE;border-radius:5px;padding:8px 11px;min-height:19px;selection-background-color:#236279;}
+QPushButton {font-weight:600;}
+QPushButton:hover,QWidget#inspect QPushButton:hover {background:#1c3044;border-color:#416277;}
+QPushButton:focus,QLineEdit:focus,QComboBox:focus,QDateTimeEdit:focus,QPlainTextEdit:focus {border-color:@CYAN;}
+QPushButton:disabled,QDateTimeEdit:disabled,QComboBox:disabled {color:#708198;background:#101a29;}
+QPushButton#primary,QWidget#inspect QPushButton#primary {background:@CYAN;color:#041920;border:1px solid @CYAN;padding:9px 16px;}
+QPushButton#primary:hover,QWidget#inspect QPushButton#primary:hover {background:#60edfd;}
+QWidget#rail QPushButton {text-align:left;border:0;padding:12px;color:@MUTED;}
+QWidget#rail QPushButton:hover {background:@PANEL;}
+QWidget#rail QPushButton:checked {background:@ACTIVE;color:@CYAN;}
+QPushButton#bare,QWidget#inspect QPushButton#bare {border:0;color:@MUTED;background:transparent;padding:5px;}
+QPushButton#bare:hover,QWidget#inspect QPushButton#bare:hover {background:#1c3044;color:@WHITE;}
+QComboBox {padding-right:26px;}
+QComboBox::drop-down {width:25px;border:none;}
+QComboBox::down-arrow {image:url("@ASSETS/down.svg");width:14px;height:14px;}
+QComboBox QAbstractItemView,QMenu {background:@PANEL;color:@WHITE;selection-background-color:@ACTIVE;border:1px solid @LINE;padding:5px;}
+QMenu::item {padding:9px 20px;}
+QMenu::item:selected {background:@ACTIVE;}
+QListView {border:0;outline:0;}
+QScrollBar:vertical {background:transparent;width:7px;margin:0;}
+QScrollBar::handle:vertical,QWidget#inspect QScrollBar::handle:vertical {background:#35495d;min-height:22px;border-radius:3px;}
+QScrollBar::add-line:vertical,QScrollBar::sub-line:vertical {height:0;}
+QScrollBar:horizontal {height:8px;}
+QScrollBar::handle:horizontal {background:#35495d;}
+QToolTip {color:@WHITE;background:@PANEL;border:1px solid @LINE;}
+QPlainTextEdit {padding:7px;}
+QCheckBox {spacing:8px;}
+QCheckBox::indicator {width:15px;height:15px;border:1px solid #52738a;border-radius:3px;background:@PANEL;}
+QCheckBox::indicator:checked {background:@CYAN;border:3px solid @ACTIVE;width:11px;height:11px;}
+QDialog {background:@BG;}
+QWidget#rail QLabel#muted {color:@MUTED;font-size:12px;}
+QLabel#data {color:@WHITE;font-weight:600;font-size:14px;}
+
+QPushButton#primary:disabled {background:#193349;color:#8497a7;border-color:#29394b;}
+QDateTimeEdit::up-button,QDateTimeEdit::down-button {width:16px;border:none;}
+QDateTimeEdit::down-arrow {image:url("@ASSETS/down.svg");width:10px;height:10px;}
+QDateTimeEdit::up-arrow {image:url("@ASSETS/up.svg");width:10px;height:10px;}
+
+QTabWidget::pane {border:1px solid @LINE;}
+QTabBar::tab {padding:11px 16px;color:@MUTED;border-bottom:2px solid transparent;}
+QTabBar::tab:selected {background:@ACTIVE;color:@CYAN;border-bottom-color:@CYAN;}
+QTableView {border:1px solid @LINE;alternate-background-color:#101e30;selection-background-color:#19405a;selection-color:@WHITE;}
+QHeaderView::section {background:@PANEL;color:@MUTED;padding:7px;border:0;}
+QProgressBar {border:none;background:@PANEL;}
+QProgressBar::chunk {background:@CYAN;}

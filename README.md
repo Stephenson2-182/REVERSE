@@ -6,7 +6,7 @@
 
 REVERSE is an offline desktop workspace for asking which histories are consistent with incomplete evidence. It keeps observations, estimates and analyst assumptions separate. A flight recorder gap, a cooling trace and conflicting entry records illustrate three different ways to answer that question.
 
-[User guide](docs/USER_GUIDE.md) · [PDF manual](docs/REVERSE-User-Guide.pdf)
+[User guide](docs/USER_GUIDE.md) · [PDF manual](docs/REVERSE-User-Guide.pdf) · [Five-minute demo guide](docs/DEMO_GUIDE.md) · [Guide de démonstration en français](docs/DEMO_GUIDE_FR.md)
 
 ## Explore three synthetic investigations
 
